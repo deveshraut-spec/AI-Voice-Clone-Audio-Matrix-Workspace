@@ -1,0 +1,6 @@
+{
+  "name": "AI Voice Clone & Audio Matrix Workspace",
+  "description": "An interactive workspace for AI voice cloning, customizable multi-speaker TTS, and procedural audio matrix creation inspired by music and words.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
